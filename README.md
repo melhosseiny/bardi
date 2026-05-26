@@ -1,6 +1,6 @@
 # bardi
 
-Content management system for [warm-dawn](https://github.com/melhosseiny/warm-dawn).
+Markdown CMS.
 
 [![deno doc](https://doc.deno.land/badge.svg)](https://doc.deno.land/https://raw.githubusercontent.com/melhosseiny/bardi/main/bardi.js)
 
@@ -17,5 +17,5 @@ To install:
 
 ```shell
 > # install
-> deno install --allow-net --allow-read --allow-write bardi.js
+> deno install -g -N -R -W --allow-import -n bardi mod.js
 ```
